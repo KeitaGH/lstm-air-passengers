@@ -1,0 +1,30 @@
+{
+  "seed": 42,
+  "lookback": 12,
+  "best_epoch": 145,
+  "epochs_run": 195,
+  "best_validation_loss": 0.012568019330501556,
+  "train_min": 104.0,
+  "train_max": 413.0,
+  "evaluation": "rolling one-step-ahead, observed past, fixed model",
+  "versions": {
+    "python": "3.11.9",
+    "torch": "2.5.1+cpu",
+    "numpy": "2.4.6",
+    "pandas": "2.2.3"
+  },
+  "metrics": [
+    {
+      "Model": "LSTM",
+      "MAE": 45.84326299031576,
+      "RMSE": 58.72474285201829,
+      "MAPE (%)": 9.532724684878797
+    },
+    {
+      "Model": "Seasonal naive",
+      "MAE": 47.583333333333336,
+      "RMSE": 49.98666488841466,
+      "MAPE (%)": 10.522728354862307
+    }
+  ]
+}
